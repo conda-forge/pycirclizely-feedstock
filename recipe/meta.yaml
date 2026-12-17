@@ -1,5 +1,5 @@
 {% set name = "pyCirclizely" %}
-{% set version = "1.1.0" %}
+{% set version = "1.1.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pycirclizely-{{ version }}.tar.gz
-  sha256: ba460824782855f89d204e6694e4ddf344806262b865c29484ea3346f62cb53d
+  sha256: bd06209a83485ba2797d023737070789ebfea0c69ef41635600297620ad797f6
 
 build:
   noarch: python
@@ -25,7 +25,7 @@ requirements:
     - nbformat >=4.2.0
     - numpy >=1.21
     - pandas >=1.3.5
-    - plotly ==5.24.0
+    - plotly >=5.24.0,<8
     - webcolors >=24.11
 
 test:
